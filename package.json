@@ -2,6 +2,8 @@
   "name": "claude-code-predictor",
   "displayName": "Claude Code Predictor",
   "description": "AI-powered code completion using Anthropic's Claude API or Claude Code CLI",
+  "license": "Apache-2.0",
+  "author": "Abhishek Verma (https://axvrma.com)",
   "version": "0.1.0",
   "engines": {
     "vscode": "^1.98.0"
