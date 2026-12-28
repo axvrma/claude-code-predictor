@@ -77,4 +77,8 @@ If Claude Code CLI isn't working:
 
 ## License
 
-MIT
+Licensed under the [Apache License 2.0](LICENSE). Copyright 2025-2026 [Abhishek Verma](https://axvrma.com).
+
+You are welcome to use, change and share this code. If you redistribute it or something built from it, keep the license and the attribution in [NOTICE](NOTICE), and state what you changed. Suggested credit:
+
+> Based on [Claude Code Predictor](https://github.com/axvrma/claude-code-predictor) by [Abhishek Verma](https://axvrma.com)
